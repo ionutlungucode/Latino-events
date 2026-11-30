@@ -322,6 +322,17 @@
       "imagine": "images/2132270347653792.jpg",
       "sursa": "Pandance Academy Sibiu",
       "colectat_la": "2026-11-04T15:08:12.210216+00:00"
+    },
+    {
+      "id": "1816055023038227",
+      "link": "https://www.facebook.com/events/1816055023038227/",
+      "titlu": "The Holiday Mix",
+      "data_raw": "Lu, 30 nov. la 21:30",
+      "data_parsed": "2026-11-30T21:30:00",
+      "locatie": "Mille 18 Events, București",
+      "imagine": "images/1816055023038227.jpg",
+      "sursa": "The Social Dance Hub",
+      "colectat_la": "2026-11-30T10:00:00+00:00"
     }
   ]
 }
