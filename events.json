@@ -136,6 +136,18 @@
       "colectat_la": "2026-11-12T15:08:43.148366+00:00"
     },
     {
+      "id": "880653961086326",
+      "link": "https://www.facebook.com/events/880653961086326/",
+      "titlu": "Umoja Dance Festival Romania 2026",
+      "data_raw": "Vi, 4 dec. la 21:00 - 7 dec. la 04:00",
+      "data_parsed": "2026-12-04T21:00:00",
+      "locatie": "Cafeneaua Actorilor, București",
+      "imagine": "images/880653961086326.jpg",
+      "sursa": "Kizomba Treat",
+      "colectat_la": "2026-12-02T18:21:46.172916+00:00",
+      "manual": true
+    },
+    {
       "id": "2166067497606415",
       "link": "https://www.facebook.com/events/2166067497606415/",
       "titlu": "GOLDEN SUNDAYS - 6 DECEMBER 2026",
@@ -189,6 +201,30 @@
       "imagine": "images/2515567752283514.jpg",
       "sursa": "Urban Kiz & Tarraxo Bucharest",
       "colectat_la": "2026-11-24T17:02:56.208337+00:00",
+      "manual": true
+    },
+    {
+      "id": "1641830150651318",
+      "link": "https://www.facebook.com/events/1641830150651318/",
+      "titlu": "Salsa Factory 18th Anniversary",
+      "data_raw": "Dum, 20 dec. la 18:00",
+      "data_parsed": "2026-12-20T18:00:00",
+      "locatie": "Amalfi Alegria, București",
+      "imagine": "images/1641830150651318.jpg",
+      "sursa": "Salsa Factory",
+      "colectat_la": "2026-12-02T18:21:46.172916+00:00",
+      "manual": true
+    },
+    {
+      "id": "1846003009886480",
+      "link": "https://www.facebook.com/events/1846003009886480/",
+      "titlu": "CHRISTMAS PARTY",
+      "data_raw": "Dum, 20 dec. la 20:00",
+      "data_parsed": "2026-12-20T20:00:00",
+      "locatie": "Ipotetic Club, București",
+      "imagine": "images/1846003009886480.jpg",
+      "sursa": "Adicto",
+      "colectat_la": "2026-12-02T18:21:46.172916+00:00",
       "manual": true
     },
     {
