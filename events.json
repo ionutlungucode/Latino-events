@@ -1,61 +1,6 @@
 {
-  "actualizat_la": "2026-11-25T09:57:10.401106+00:00",
+  "actualizat_la": "2026-12-02T16:40:30.286696+00:00",
   "events": [
-    {
-      "id": "1547563706147716",
-      "link": "https://www.facebook.com/events/1547563706147716/",
-      "titlu": "15th Transilvania Salsa Fest",
-      "data_raw": "J, 19 nov. - 23 nov.",
-      "data_parsed": "2026-11-19T00:00:00",
-      "locatie": "Grand Hotel Napoca, Cluj-Napoca",
-      "imagine": "images/1547563706147716.jpg",
-      "sursa": "Transilvania Salsa Fest",
-      "colectat_la": "2026-10-13T19:28:33.045204+00:00"
-    },
-    {
-      "id": "2699238893923955-2026-11-19",
-      "link": "https://www.facebook.com/events/2699238893923955/",
-      "titlu": "Latin Nights 4friends every thursday 2026",
-      "data_raw": "J, 19 nov. la 21:00",
-      "data_parsed": "2026-11-19T21:00:00",
-      "locatie": "Victoriei Ballroom, București",
-      "imagine": "images/2699238893923955-2026-11-19.jpg",
-      "sursa": "Latin Nights 4friends",
-      "colectat_la": "2026-11-18T11:19:39.617555+00:00"
-    },
-    {
-      "id": "1113012904779775",
-      "link": "https://www.facebook.com/events/1113012904779775/",
-      "titlu": "PAPARAZZI CHOCOLATE",
-      "data_raw": "Vi, 20 nov. la 22:00",
-      "data_parsed": "2026-11-20T22:00:00",
-      "locatie": "Restaurant Paparazzi, Strada Viorele 26, București",
-      "imagine": "images/1113012904779775.jpg",
-      "sursa": "Restaurant Paparazzi",
-      "colectat_la": "2026-11-18T11:14:11.360414+00:00"
-    },
-    {
-      "id": "2194659888108421",
-      "link": "https://www.facebook.com/events/2194659888108421/",
-      "titlu": "The Friday Mix",
-      "data_raw": "Vi, 20 nov. la 22:30",
-      "data_parsed": "2026-11-20T22:30:00",
-      "locatie": "Mille 18 Events, București",
-      "imagine": "images/2194659888108421.jpg",
-      "sursa": "The Social Dance Hub",
-      "colectat_la": "2026-11-18T11:19:39.617555+00:00"
-    },
-    {
-      "id": "2069681907087108",
-      "link": "https://www.facebook.com/events/2069681907087108/",
-      "titlu": "Hypnotic Latin Party",
-      "data_raw": "Sâm, 21 nov. la 21:00",
-      "data_parsed": "2026-11-21T21:00:00",
-      "locatie": "Amalfi Alegria, București",
-      "imagine": "images/2069681907087108.jpg",
-      "sursa": "Hypnotic Latin Party",
-      "colectat_la": "2026-10-13T19:28:33.045204+00:00"
-    },
     {
       "id": "2699238893923955-2026-11-26",
       "link": "https://www.facebook.com/events/2699238893923955/",
@@ -158,6 +103,28 @@
       "colectat_la": "2026-11-24T17:02:56.208337+00:00"
     },
     {
+      "id": "1816055023038227",
+      "link": "https://www.facebook.com/events/1816055023038227/",
+      "titlu": "The Holiday Mix",
+      "data_raw": "Lu, 30 nov. la 21:30",
+      "data_parsed": "2026-11-30T21:30:00",
+      "locatie": "Mille 18 Events, București",
+      "imagine": "images/1816055023038227.jpg",
+      "sursa": "The Social Dance Hub",
+      "colectat_la": "2026-11-30T10:00:00+00:00"
+    },
+    {
+      "id": "2699238893923955-2026-12-03",
+      "link": "https://www.facebook.com/events/2699238893923955/",
+      "titlu": "Latin Nights 4friends every thursday 2026",
+      "data_raw": "J, 3 dec. la 21:00",
+      "data_parsed": "2026-12-03T21:00:00",
+      "locatie": "Victoriei Ballroom, București",
+      "imagine": "images/2699238893923955-2026-12-03.jpg",
+      "sursa": "Latin Nights 4friends",
+      "colectat_la": "2026-12-02T16:40:30.286696+00:00"
+    },
+    {
       "id": "4901107030120533",
       "link": "https://www.facebook.com/events/4901107030120533/",
       "titlu": "Aventura Latino Party — St. Nicholas Edition",
@@ -167,6 +134,17 @@
       "imagine": "images/4901107030120533.jpg",
       "sursa": "Global Latino Bucharest",
       "colectat_la": "2026-11-12T15:08:43.148366+00:00"
+    },
+    {
+      "id": "2166067497606415",
+      "link": "https://www.facebook.com/events/2166067497606415/",
+      "titlu": "GOLDEN SUNDAYS - 6 DECEMBER 2026",
+      "data_raw": "Dum, 6 dec. la 18:30",
+      "data_parsed": "2026-12-06T18:30:00",
+      "locatie": "Amethyst Rooftop, Union Plaza Hotel, București",
+      "imagine": "images/2166067497606415.jpg",
+      "sursa": "Golden Sundays Latino Party",
+      "colectat_la": "2026-12-02T16:40:30.286696+00:00"
     },
     {
       "id": "2341817706298614",
@@ -189,6 +167,17 @@
       "imagine": "images/4510287955968026.jpg",
       "sursa": "Latin Escape",
       "colectat_la": "2026-11-24T17:02:56.208337+00:00"
+    },
+    {
+      "id": "1728724511939067",
+      "link": "https://www.facebook.com/events/1728724511939067/",
+      "titlu": "Aventura Latino Party — Special Guest Or Felus",
+      "data_raw": "Sâm, 12 dec. la 22:00",
+      "data_parsed": "2026-12-12T22:00:00",
+      "locatie": "Azero Club, București",
+      "imagine": "images/1728724511939067.jpg",
+      "sursa": "Global Latino Bucharest",
+      "colectat_la": "2026-12-02T16:40:30.286696+00:00"
     },
     {
       "id": "2515567752283514",
@@ -214,15 +203,15 @@
       "colectat_la": "2026-11-24T17:07:40.904480+00:00"
     },
     {
-      "id": "1768797334127054",
-      "link": "https://www.facebook.com/events/1768797334127054/",
-      "titlu": "¡A BAILAR! By Salsa on Sundays Bucharest",
-      "data_raw": "Sâm, 26 dec. la 22:00",
-      "data_parsed": "2026-12-26T22:00:00",
-      "locatie": "Ipotetic Club, București",
-      "imagine": "images/1768797334127054.jpg",
+      "id": "649603471173482-2026-12-27",
+      "link": "https://www.facebook.com/events/649603471173482/",
+      "titlu": "Sunday Salsa Social by Salsa On Sundays",
+      "data_raw": "Dum, 27 dec. la 14:00",
+      "data_parsed": "2026-12-27T14:00:00",
+      "locatie": "Ipotetic, București",
+      "imagine": "images/649603471173482.jpg",
       "sursa": "Salsa On Sundays",
-      "colectat_la": "2026-11-24T17:02:56.208337+00:00"
+      "colectat_la": "2026-12-02T16:40:30.286696+00:00"
     },
     {
       "id": "28851565961132484",
@@ -234,6 +223,28 @@
       "imagine": "images/28851565961132484.jpg",
       "sursa": "Pandance Academy Sibiu",
       "colectat_la": "2026-11-04T15:08:12.210216+00:00"
+    },
+    {
+      "id": "1708715210771248",
+      "link": "https://www.facebook.com/events/1708715210771248/",
+      "titlu": "REVELION 2027 – Caribbean New Year's Eve",
+      "data_raw": "J, 31 dec. la 21:00",
+      "data_parsed": "2026-12-31T21:00:00",
+      "locatie": "Victoriei Ballroom, București",
+      "imagine": "images/1708715210771248.jpg",
+      "sursa": "Latin Nights 4friends",
+      "colectat_la": "2026-12-02T16:40:30.286696+00:00"
+    },
+    {
+      "id": "1690855929093491",
+      "link": "https://www.facebook.com/events/1690855929093491/",
+      "titlu": "AZEMBORA! – Kizomba @ Paparazzi",
+      "data_raw": "Sâm, 9 ian. 2027 la 21:00",
+      "data_parsed": "2027-01-09T21:00:00",
+      "locatie": "Restaurant Paparazzi, București",
+      "imagine": "images/1690855929093491.jpg",
+      "sursa": "Restaurant Paparazzi",
+      "colectat_la": "2026-12-02T16:40:30.286696+00:00"
     },
     {
       "id": "1664773411664414",
@@ -302,6 +313,17 @@
       "colectat_la": "2026-10-13T18:41:49.106863+00:00"
     },
     {
+      "id": "1768797334127054",
+      "link": "https://www.facebook.com/events/1768797334127054/",
+      "titlu": "¡A BAILAR! By Salsa on Sundays Bucharest",
+      "data_raw": "Sâm, 10 iul. 2027 la 22:00",
+      "data_parsed": "2027-07-10T22:00:00",
+      "locatie": "Ipotetic Club, București",
+      "imagine": "images/1768797334127054.jpg",
+      "sursa": "Salsa On Sundays",
+      "colectat_la": "2026-12-02T16:40:30.286696+00:00"
+    },
+    {
       "id": "1408070568086769",
       "link": "https://www.facebook.com/events/1408070568086769/",
       "titlu": "GOZADERO LATIN FEST 21th - FEEL THE MAGIC",
@@ -322,17 +344,6 @@
       "imagine": "images/2132270347653792.jpg",
       "sursa": "Pandance Academy Sibiu",
       "colectat_la": "2026-11-04T15:08:12.210216+00:00"
-    },
-    {
-      "id": "1816055023038227",
-      "link": "https://www.facebook.com/events/1816055023038227/",
-      "titlu": "The Holiday Mix",
-      "data_raw": "Lu, 30 nov. la 21:30",
-      "data_parsed": "2026-11-30T21:30:00",
-      "locatie": "Mille 18 Events, București",
-      "imagine": "images/1816055023038227.jpg",
-      "sursa": "The Social Dance Hub",
-      "colectat_la": "2026-11-30T10:00:00+00:00"
     }
   ]
 }
