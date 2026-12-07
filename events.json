@@ -136,6 +136,18 @@
       "colectat_la": "2026-12-07T17:53:34.000826+00:00"
     },
     {
+      "id": "1236920168674567",
+      "link": "https://www.facebook.com/events/1236920168674567/",
+      "titlu": "Good Mood Dance Studio Christmas Party",
+      "data_raw": "Mi, 16 dec. la 18:00",
+      "data_parsed": "2026-12-16T18:00:00",
+      "locatie": "Strada Constantin Mille 18, București",
+      "imagine": "images/1236920168674567.jpg",
+      "sursa": "Good Mood Dance Studio",
+      "colectat_la": "2026-12-07T17:55:42.580528+00:00",
+      "manual": true
+    },
+    {
       "id": "1459262029705743",
       "link": "https://www.facebook.com/events/1459262029705743/",
       "titlu": "ELF PARTY – THE ELVES TAKE OVER!",
@@ -227,6 +239,18 @@
       "colectat_la": "2026-12-02T16:40:30.286696+00:00"
     },
     {
+      "id": "1079429081795973",
+      "link": "https://www.facebook.com/events/1079429081795973/",
+      "titlu": "REVELION LATINO 2027: ELECTRIC MIDNIGHT",
+      "data_raw": "J, 31 dec. la 22:00",
+      "data_parsed": "2026-12-31T22:00:00",
+      "locatie": "Str. Ion Minulescu 67-93, București",
+      "imagine": "images/1079429081795973.jpg",
+      "sursa": "Dance 4Fun",
+      "colectat_la": "2026-12-07T17:55:42.580528+00:00",
+      "manual": true
+    },
+    {
       "id": "2143234599645263",
       "link": "https://www.facebook.com/events/2143234599645263/",
       "titlu": "GOLDEN SUNDAYS – WELCOME 2027 EDITION | 2 JANUARY 2027",
@@ -293,6 +317,18 @@
       "colectat_la": "2026-11-24T17:02:56.208337+00:00"
     },
     {
+      "id": "2275261626418368",
+      "link": "https://www.facebook.com/events/2275261626418368/",
+      "titlu": "Angolan Dances Weekend - 3rd edition",
+      "data_raw": "Vi, 12 mar. 2027 la 20:00 - 14 mar. 2027 la 23:00",
+      "data_parsed": "2027-03-12T20:00:00",
+      "locatie": "Comuna Axintele, Ialomița",
+      "imagine": "images/2275261626418368.jpg",
+      "sursa": "Angolan Dances",
+      "colectat_la": "2026-12-07T17:55:42.580528+00:00",
+      "manual": true
+    },
+    {
       "id": "1756539045512473",
       "link": "https://www.facebook.com/events/1756539045512473/",
       "titlu": "BtoB Bachata con Salsa",
@@ -302,6 +338,18 @@
       "imagine": "images/1756539045512473.jpg",
       "sursa": "Bachata Takes Over Bucharest",
       "colectat_la": "2026-07-06T17:30:00+00:00"
+    },
+    {
+      "id": "1313420094284515",
+      "link": "https://www.facebook.com/events/1313420094284515/",
+      "titlu": "B-Zouk Festival",
+      "data_raw": "Vi, 14 mai 2027 la 19:00 - 17 mai 2027 la 03:00",
+      "data_parsed": "2027-05-14T19:00:00",
+      "locatie": "București",
+      "imagine": "images/1313420094284515.jpg",
+      "sursa": "Free Spirit Dance",
+      "colectat_la": "2026-12-07T17:55:42.580528+00:00",
+      "manual": true
     },
     {
       "id": "1350583080378237",
