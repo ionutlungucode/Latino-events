@@ -1,84 +1,6 @@
 {
-  "actualizat_la": "2026-12-02T16:40:30.286696+00:00",
+  "actualizat_la": "2026-12-07T17:53:34.000826+00:00",
   "events": [
-    {
-      "id": "2699238893923955-2026-11-26",
-      "link": "https://www.facebook.com/events/2699238893923955/",
-      "titlu": "Latin Nights 4friends every thursday 2026",
-      "data_raw": "J, 26 nov. la 21:00",
-      "data_parsed": "2026-11-26T21:00:00",
-      "locatie": "Victoriei Ballroom, București",
-      "imagine": "images/2699238893923955-2026-11-26.jpg",
-      "sursa": "Latin Nights 4friends",
-      "colectat_la": "2026-11-24T17:11:15.330164+00:00"
-    },
-    {
-      "id": "avangard-2026-11-27",
-      "link": "https://www.instagram.com/p/De88rYwoSk_/",
-      "titlu": "Avangard Latino Party",
-      "data_raw": "Vi, 27 nov.",
-      "data_parsed": "2026-11-27T00:00:00",
-      "locatie": "Velveto Events, București",
-      "imagine": "images/avangard-2026-11-27.jpg",
-      "sursa": "Avangard Latino Party",
-      "colectat_la": "2026-11-25T09:57:10.401106+00:00",
-      "manual": true
-    },
-    {
-      "id": "1493178132660238",
-      "link": "https://www.facebook.com/events/1493178132660238/",
-      "titlu": "LATIN ESCAPE – OPPOSITE DAY",
-      "data_raw": "Vi, 27 nov. la 21:00",
-      "data_parsed": "2026-11-27T21:00:00",
-      "locatie": "DaVinci Bobalna, Ploiești",
-      "imagine": "images/1493178132660238.jpg",
-      "sursa": "Latin Escape",
-      "colectat_la": "2026-11-24T17:02:56.208337+00:00"
-    },
-    {
-      "id": "1491872722856715",
-      "link": "https://www.facebook.com/events/1491872722856715/",
-      "titlu": "The Social Night Royale — Ruby Rooms",
-      "data_raw": "Vi, 27 nov. la 22:30",
-      "data_parsed": "2026-11-27T22:30:00",
-      "locatie": "Restaurant Monarh, București",
-      "imagine": "images/1491872722856715.jpg",
-      "sursa": "The Social Dance Hub",
-      "colectat_la": "2026-11-04T15:08:12.210216+00:00"
-    },
-    {
-      "id": "1819155252532748",
-      "link": "https://www.facebook.com/events/1819155252532748/",
-      "titlu": "La Lokura 5th Edition — Cinderella's Ball",
-      "data_raw": "Sâm, 28 nov. la 21:00",
-      "data_parsed": "2026-11-28T21:00:00",
-      "locatie": "Casa Presei Libere, București",
-      "imagine": "images/1819155252532748.jpg",
-      "sursa": "Latin Nights 4friends",
-      "colectat_la": "2026-11-12T15:08:43.148366+00:00"
-    },
-    {
-      "id": "1436473178625701",
-      "link": "https://www.facebook.com/events/1436473178625701/",
-      "titlu": "AZEMBORA ! Kizomba @ Paparazzi",
-      "data_raw": "Sâm, 28 nov. la 21:00",
-      "data_parsed": "2026-11-28T21:00:00",
-      "locatie": "Restaurant Paparazzi, București",
-      "imagine": "images/1436473178625701.jpg",
-      "sursa": "Restaurant Paparazzi",
-      "colectat_la": "2026-11-18T11:14:11.360414+00:00"
-    },
-    {
-      "id": "649603471173482-2026-11-29",
-      "link": "https://www.facebook.com/events/649603471173482/",
-      "titlu": "Sunday Salsa Social by Salsa On Sundays",
-      "data_raw": "Dum, 29 nov. la 14:00",
-      "data_parsed": "2026-11-29T14:00:00",
-      "locatie": "Ipotetic, București",
-      "imagine": "images/649603471173482.jpg",
-      "sursa": "Salsa On Sundays",
-      "colectat_la": "2026-11-24T17:02:56.208337+00:00"
-    },
     {
       "id": "1703149197995541",
       "link": "https://www.facebook.com/events/1703149197995541/",
@@ -159,6 +81,17 @@
       "colectat_la": "2026-12-02T16:40:30.286696+00:00"
     },
     {
+      "id": "2699238893923955-2026-12-10",
+      "link": "https://www.facebook.com/events/2699238893923955/",
+      "titlu": "Latin Nights 4friends every thursday 2026",
+      "data_raw": "J, 10 dec. la 21:00",
+      "data_parsed": "2026-12-10T21:00:00",
+      "locatie": "Victoriei Ballroom, București",
+      "imagine": "images/2699238893923955-2026-12-10.jpg",
+      "sursa": "Latin Nights 4friends",
+      "colectat_la": "2026-12-07T17:53:34.000826+00:00"
+    },
+    {
       "id": "2341817706298614",
       "link": "https://www.facebook.com/events/2341817706298614/",
       "titlu": "EL FESTIVAL by SALSA ON SUNDAYS BUCHAREST - 2nd YEAR ANNIVERSARY",
@@ -190,6 +123,28 @@
       "imagine": "images/1728724511939067.jpg",
       "sursa": "Global Latino Bucharest",
       "colectat_la": "2026-12-02T16:40:30.286696+00:00"
+    },
+    {
+      "id": "893420800516433",
+      "link": "https://www.facebook.com/events/893420800516433/",
+      "titlu": "The Social Night Royale — Christmas Party",
+      "data_raw": "Sâm, 12 dec. la 22:30",
+      "data_parsed": "2026-12-12T22:30:00",
+      "locatie": "Restaurant Monarh, București",
+      "imagine": "images/893420800516433.jpg",
+      "sursa": "The Social Dance Hub",
+      "colectat_la": "2026-12-07T17:53:34.000826+00:00"
+    },
+    {
+      "id": "1459262029705743",
+      "link": "https://www.facebook.com/events/1459262029705743/",
+      "titlu": "ELF PARTY – THE ELVES TAKE OVER!",
+      "data_raw": "Vi, 18 dec. la 21:00",
+      "data_parsed": "2026-12-18T21:00:00",
+      "locatie": "Ploiești",
+      "imagine": "images/1459262029705743.jpg",
+      "sursa": "Latin Escape",
+      "colectat_la": "2026-12-07T17:53:34.000826+00:00"
     },
     {
       "id": "2515567752283514",
@@ -228,15 +183,15 @@
       "manual": true
     },
     {
-      "id": "2143234599645263",
-      "link": "https://www.facebook.com/events/2143234599645263/",
-      "titlu": "GOLDEN SUNDAYS – GOLDEN CHRISTMAS EDITION | 26 DECEMBER 2026",
-      "data_raw": "Sâm, 26 dec. la 19:00",
-      "data_parsed": "2026-12-26T19:00:00",
-      "locatie": "Amethyst Rooftop, Union Plaza Hotel, București",
-      "imagine": "images/2143234599645263.jpg",
-      "sursa": "Golden Sundays Latino Party",
-      "colectat_la": "2026-11-24T17:07:40.904480+00:00"
+      "id": "1399881375419324",
+      "link": "https://www.facebook.com/events/1399881375419324/",
+      "titlu": "LA LOKURA 6th Edition — Bad Santa / Elf on the Shelf",
+      "data_raw": "Sâm, 26 dec. la 21:00",
+      "data_parsed": "2026-12-26T21:00:00",
+      "locatie": "Viktoria Events Ballroom, București",
+      "imagine": "images/1399881375419324.jpg",
+      "sursa": "Latin Nights 4friends",
+      "colectat_la": "2026-12-07T17:53:34.000826+00:00"
     },
     {
       "id": "649603471173482-2026-12-27",
@@ -270,6 +225,17 @@
       "imagine": "images/1708715210771248.jpg",
       "sursa": "Latin Nights 4friends",
       "colectat_la": "2026-12-02T16:40:30.286696+00:00"
+    },
+    {
+      "id": "2143234599645263",
+      "link": "https://www.facebook.com/events/2143234599645263/",
+      "titlu": "GOLDEN SUNDAYS – WELCOME 2027 EDITION | 2 JANUARY 2027",
+      "data_raw": "Sâm, 2 ian. 2027 la 21:00",
+      "data_parsed": "2027-01-02T21:00:00",
+      "locatie": "Amethyst Rooftop, Union Plaza Hotel, București",
+      "imagine": "images/2143234599645263.jpg",
+      "sursa": "Golden Sundays Latino Party",
+      "colectat_la": "2026-12-07T17:53:34.000826+00:00"
     },
     {
       "id": "1690855929093491",
