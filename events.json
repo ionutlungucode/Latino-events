@@ -1,85 +1,6 @@
 {
-  "actualizat_la": "2026-12-07T17:53:34.000826+00:00",
+  "actualizat_la": "2026-12-14T23:29:24.518925+00:00",
   "events": [
-    {
-      "id": "1703149197995541",
-      "link": "https://www.facebook.com/events/1703149197995541/",
-      "titlu": "Golden Sundays - Luni, 30 Noiembrie",
-      "data_raw": "Lu, 30 nov. la 19:00",
-      "data_parsed": "2026-11-30T19:00:00",
-      "locatie": "Amethyst Rooftop, Union Plaza Hotel, București",
-      "imagine": "images/1703149197995541.jpg",
-      "sursa": "Golden Sundays Latino Party",
-      "colectat_la": "2026-11-25T09:57:10.401106+00:00",
-      "manual": true
-    },
-    {
-      "id": "997685846071533",
-      "link": "https://www.facebook.com/events/997685846071533/",
-      "titlu": "DANCERS NIGHT - 31 NOI@SILVER61 Preoteasa (OldSchool) - Special Edition",
-      "data_raw": "Lu, 30 nov. la 21:00",
-      "data_parsed": "2026-11-30T21:00:00",
-      "locatie": "Restaurant Old School, București",
-      "imagine": "images/997685846071533.jpg",
-      "sursa": "Galaxy Dance Company & Events",
-      "colectat_la": "2026-11-24T17:02:56.208337+00:00"
-    },
-    {
-      "id": "1816055023038227",
-      "link": "https://www.facebook.com/events/1816055023038227/",
-      "titlu": "The Holiday Mix",
-      "data_raw": "Lu, 30 nov. la 21:30",
-      "data_parsed": "2026-11-30T21:30:00",
-      "locatie": "Mille 18 Events, București",
-      "imagine": "images/1816055023038227.jpg",
-      "sursa": "The Social Dance Hub",
-      "colectat_la": "2026-11-30T10:00:00+00:00"
-    },
-    {
-      "id": "2699238893923955-2026-12-03",
-      "link": "https://www.facebook.com/events/2699238893923955/",
-      "titlu": "Latin Nights 4friends every thursday 2026",
-      "data_raw": "J, 3 dec. la 21:00",
-      "data_parsed": "2026-12-03T21:00:00",
-      "locatie": "Victoriei Ballroom, București",
-      "imagine": "images/2699238893923955-2026-12-03.jpg",
-      "sursa": "Latin Nights 4friends",
-      "colectat_la": "2026-12-02T16:40:30.286696+00:00"
-    },
-    {
-      "id": "4901107030120533",
-      "link": "https://www.facebook.com/events/4901107030120533/",
-      "titlu": "Aventura Latino Party — St. Nicholas Edition",
-      "data_raw": "Vi, 4 dec. la 21:00",
-      "data_parsed": "2026-12-04T21:00:00",
-      "locatie": "Azero Club, București",
-      "imagine": "images/4901107030120533.jpg",
-      "sursa": "Global Latino Bucharest",
-      "colectat_la": "2026-11-12T15:08:43.148366+00:00"
-    },
-    {
-      "id": "880653961086326",
-      "link": "https://www.facebook.com/events/880653961086326/",
-      "titlu": "Umoja Dance Festival Romania 2026",
-      "data_raw": "Vi, 4 dec. la 21:00 - 7 dec. la 04:00",
-      "data_parsed": "2026-12-04T21:00:00",
-      "locatie": "Cafeneaua Actorilor, București",
-      "imagine": "images/880653961086326.jpg",
-      "sursa": "Kizomba Treat",
-      "colectat_la": "2026-12-02T18:21:46.172916+00:00",
-      "manual": true
-    },
-    {
-      "id": "2166067497606415",
-      "link": "https://www.facebook.com/events/2166067497606415/",
-      "titlu": "GOLDEN SUNDAYS - 6 DECEMBER 2026",
-      "data_raw": "Dum, 6 dec. la 18:30",
-      "data_parsed": "2026-12-06T18:30:00",
-      "locatie": "Amethyst Rooftop, Union Plaza Hotel, București",
-      "imagine": "images/2166067497606415.jpg",
-      "sursa": "Golden Sundays Latino Party",
-      "colectat_la": "2026-12-02T16:40:30.286696+00:00"
-    },
     {
       "id": "2699238893923955-2026-12-10",
       "link": "https://www.facebook.com/events/2699238893923955/",
@@ -171,6 +92,17 @@
       "manual": true
     },
     {
+      "id": "2699238893923955-2026-12-17",
+      "link": "https://www.facebook.com/events/2699238893923955/",
+      "titlu": "Latin Nights 4friends every thursday 2026",
+      "data_raw": "J, 17 dec. la 21:00",
+      "data_parsed": "2026-12-17T21:00:00",
+      "locatie": "Victoriei Ballroom, București",
+      "imagine": "images/2699238893923955-2026-12-17.jpg",
+      "sursa": "Latin Nights 4friends",
+      "colectat_la": "2026-12-14T23:29:24.518925+00:00"
+    },
+    {
       "id": "1459262029705743",
       "link": "https://www.facebook.com/events/1459262029705743/",
       "titlu": "ELF PARTY – THE ELVES TAKE OVER!",
@@ -180,6 +112,42 @@
       "imagine": "images/1459262029705743.jpg",
       "sursa": "Latin Escape",
       "colectat_la": "2026-12-07T17:53:34.000826+00:00"
+    },
+    {
+      "id": "3189108381280151",
+      "link": "https://www.facebook.com/events/3189108381280151/",
+      "titlu": "Sonrisa Special Weekend – Christmas Edition",
+      "data_raw": "Vi, 18 dec. la 21:00 - 19 dec.",
+      "data_parsed": "2026-12-18T21:00:00",
+      "locatie": "Sonrisa Dance Center, Piața Mihai Viteazu 17, Cluj-Napoca",
+      "imagine": "images/3189108381280151.jpg",
+      "sursa": "Sonrisa Dance Center",
+      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
+      "manual": true
+    },
+    {
+      "id": "dancexplosion-2026-12-18",
+      "link": "https://www.instagram.com/p/Dg7Y59kgtRw/",
+      "titlu": "Latino Christmas Party – Dance Xplosion",
+      "data_raw": "Vi, 18 dec. la 21:00",
+      "data_parsed": "2026-12-18T21:00:00",
+      "locatie": "Dance Xplosion Academy, Bd. Victoriei 42, et. 3, Sibiu",
+      "imagine": "images/dancexplosion-2026-12-18.jpg",
+      "sursa": "Dance Xplosion Academy",
+      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
+      "manual": true
+    },
+    {
+      "id": "salsacaliente-2026-12-18",
+      "link": "https://www.instagram.com/p/Dg7jsubNQAf/",
+      "titlu": "Petrecere Dominicană – Salsa Caliente",
+      "data_raw": "Vi, 18 dec. la 21:00",
+      "data_parsed": "2026-12-18T21:00:00",
+      "locatie": "Salsa Caliente, Intrarea Iulia Hasdeu 1, București",
+      "imagine": "images/salsacaliente-2026-12-18.jpg",
+      "sursa": "Salsa Opt",
+      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
+      "manual": true
     },
     {
       "id": "2515567752283514",
@@ -203,6 +171,18 @@
       "imagine": "images/1641830150651318.jpg",
       "sursa": "Salsa Factory",
       "colectat_la": "2026-12-02T18:21:46.172916+00:00",
+      "manual": true
+    },
+    {
+      "id": "magicdance-2026-12-20",
+      "link": "https://www.facebook.com/MagicDanceBucuresti/",
+      "titlu": "Salsa · Bachata · Kizomba – Magic Dance Academy",
+      "data_raw": "Dum, 20 dec. la 18:00",
+      "data_parsed": "2026-12-20T18:00:00",
+      "locatie": "Str. Justiției 54, clădirea Ascensorul, et. 3, București",
+      "imagine": "images/magicdance-2026-12-20.jpg",
+      "sursa": "Magic Dance Academy",
+      "colectat_la": "2026-12-14T23:18:24.197521+00:00",
       "manual": true
     },
     {
@@ -230,6 +210,17 @@
       "manual": true
     },
     {
+      "id": "1145852341485713",
+      "link": "https://www.facebook.com/events/1145852341485713/",
+      "titlu": "CHRISTMAS PARTY – LATIN ESCAPE",
+      "data_raw": "Vi, 25 dec. la 20:00",
+      "data_parsed": "2026-12-25T20:00:00",
+      "locatie": "Ploiești",
+      "imagine": "images/1145852341485713.jpg",
+      "sursa": "Latin Escape",
+      "colectat_la": "2026-12-14T23:29:24.518925+00:00"
+    },
+    {
       "id": "1399881375419324",
       "link": "https://www.facebook.com/events/1399881375419324/",
       "titlu": "LA LOKURA 6th Edition — Bad Santa / Elf on the Shelf",
@@ -250,6 +241,18 @@
       "imagine": "images/649603471173482.jpg",
       "sursa": "Salsa On Sundays",
       "colectat_la": "2026-12-02T16:40:30.286696+00:00"
+    },
+    {
+      "id": "lanegra-2026-12-31",
+      "link": "https://www.instagram.com/p/Df9l3LeqUoL/",
+      "titlu": "Revelion 2027 la La Negra",
+      "data_raw": "J, 31 dec.",
+      "data_parsed": "2026-12-31T00:00:00",
+      "locatie": "La Negra, Str. Traian 238, București",
+      "imagine": "",
+      "sursa": "La Negra",
+      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
+      "manual": true
     },
     {
       "id": "2548568795620668",
@@ -286,6 +289,30 @@
       "colectat_la": "2026-12-02T16:40:30.286696+00:00"
     },
     {
+      "id": "1111261678281226",
+      "link": "https://www.facebook.com/events/1111261678281226/",
+      "titlu": "Revelion 2027 în pași de dans – Dance Xplosion Academy",
+      "data_raw": "J, 31 dec. la 21:00",
+      "data_parsed": "2026-12-31T21:00:00",
+      "locatie": "Bd. Victoriei 42, et. 3, Sibiu",
+      "imagine": "images/1111261678281226.jpg",
+      "sursa": "Dance Xplosion Academy",
+      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
+      "manual": true
+    },
+    {
+      "id": "sonrisa-2026-12-31",
+      "link": "https://www.instagram.com/p/DfwiQDrNgD4/",
+      "titlu": "Revelionul Dansatorilor Latino – Cluj",
+      "data_raw": "J, 31 dec. la 21:00",
+      "data_parsed": "2026-12-31T21:00:00",
+      "locatie": "Wonderland Resort, Sala Riviera, Cluj",
+      "imagine": "images/sonrisa-2026-12-31.jpg",
+      "sursa": "Sonrisa Dance Center",
+      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
+      "manual": true
+    },
+    {
       "id": "1129661806498789",
       "link": "https://www.facebook.com/events/1129661806498789/",
       "titlu": "DA Revelion 2027",
@@ -295,6 +322,18 @@
       "imagine": "images/1129661806498789.jpg",
       "sursa": "Dansatorii Anonimi D.C.",
       "colectat_la": "2026-12-10T10:53:07.713985+00:00",
+      "manual": true
+    },
+    {
+      "id": "1085731187849122",
+      "link": "https://www.facebook.com/events/1085731187849122/",
+      "titlu": "Revelion Imperius 2026 → 2027 – Latino Party",
+      "data_raw": "J, 31 dec. la 21:30",
+      "data_parsed": "2026-12-31T21:30:00",
+      "locatie": "Strada Soldat Coman Ion 18, București",
+      "imagine": "images/1085731187849122.jpg",
+      "sursa": "Imperius Dance Latino",
+      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
       "manual": true
     },
     {
@@ -330,6 +369,18 @@
       "imagine": "images/1690855929093491.jpg",
       "sursa": "Restaurant Paparazzi",
       "colectat_la": "2026-12-02T16:40:30.286696+00:00"
+    },
+    {
+      "id": "1985847112391976",
+      "link": "https://www.facebook.com/events/1985847112391976/",
+      "titlu": "BUCUREȘTI DISCO PARTY",
+      "data_raw": "Sâm, 9 ian. 2027 la 21:00",
+      "data_parsed": "2027-01-09T21:00:00",
+      "locatie": "Restaurant Old School, Calea Plevnei 61, București",
+      "imagine": "images/1985847112391976.jpg",
+      "sursa": "Sorin Lupascu.ro",
+      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
+      "manual": true
     },
     {
       "id": "1664773411664414",
@@ -385,6 +436,18 @@
       "imagine": "images/2275261626418368.jpg",
       "sursa": "Angolan Dances",
       "colectat_la": "2026-12-07T17:55:42.580528+00:00",
+      "manual": true
+    },
+    {
+      "id": "4405008639736020",
+      "link": "https://www.facebook.com/events/4405008639736020/",
+      "titlu": "6th Carpathian Latino Fest 2027",
+      "data_raw": "Vi, 26 mar. 2027 la 15:00 - 29 mar. 2027",
+      "data_parsed": "2027-03-26T15:00:00",
+      "locatie": "Ramada by Wyndham, Râmnicu Vâlcea",
+      "imagine": "images/4405008639736020.jpg",
+      "sursa": "Carpathian Latino Fest",
+      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
       "manual": true
     },
     {
