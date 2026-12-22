@@ -1,5 +1,5 @@
 {
-  "actualizat_la": "2026-12-22T20:51:52.922370+00:00",
+  "actualizat_la": "2026-12-22T21:02:06.431933+00:00",
   "events": [
     {
       "id": "1236920168674567",
@@ -178,13 +178,25 @@
     {
       "id": "lanegra-2026-12-31",
       "link": "https://www.instagram.com/p/Df9l3LeqUoL/",
-      "titlu": "Revelion 2027 la La Negra",
+      "titlu": "Revelion 2027 – Pirații din Caraibe",
       "data_raw": "J, 31 dec. 2026",
       "data_parsed": "2026-12-31T00:00:00",
       "locatie": "La Negra, Str. Traian 238, București",
-      "imagine": "",
+      "imagine": "images/lanegra-2026-12-31.jpg",
       "sursa": "La Negra",
-      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
+      "colectat_la": "2026-12-22T21:02:06.429794+00:00",
+      "manual": true
+    },
+    {
+      "id": "salsacaliente-2026-12-31",
+      "link": "https://www.instagram.com/p/DgijCcLuovY/",
+      "titlu": "Revelion 2027 – Salsa Caliente",
+      "data_raw": "J, 31 dec. 2026",
+      "data_parsed": "2026-12-31T00:00:00",
+      "locatie": "Salsa Caliente, Intrarea Iulia Hasdeu 1, București",
+      "imagine": "images/salsacaliente-2026-12-31.jpg",
+      "sursa": "Salsa Opt",
+      "colectat_la": "2026-12-22T21:02:06.429794+00:00",
       "manual": true
     },
     {
@@ -246,6 +258,18 @@
       "manual": true
     },
     {
+      "id": "consabor-2026-12-31",
+      "link": "https://www.facebook.com/reel/1577450332111682",
+      "titlu": "Revelion con Sabor 2027",
+      "data_raw": "J, 31 dec. 2026 la 21:00",
+      "data_parsed": "2026-12-31T21:00:00",
+      "locatie": "Noul studio Con Sabor, București",
+      "imagine": "images/consabor-2026-12-31.jpg",
+      "sursa": "Con Sabor",
+      "colectat_la": "2026-12-22T21:02:06.429794+00:00",
+      "manual": true
+    },
+    {
       "id": "1129661806498789",
       "link": "https://www.facebook.com/events/1129661806498789/",
       "titlu": "DA Revelion 2027",
@@ -279,6 +303,30 @@
       "imagine": "images/1079429081795973.jpg",
       "sursa": "Dance 4Fun",
       "colectat_la": "2026-12-07T17:55:42.580528+00:00",
+      "manual": true
+    },
+    {
+      "id": "idance-2026-12-31",
+      "link": "https://www.instagram.com/p/DhLFKxOx50p/",
+      "titlu": "Do You Dance? New Year Party 2027",
+      "data_raw": "J, 31 dec. 2026 la 22:00",
+      "data_parsed": "2026-12-31T22:00:00",
+      "locatie": "iDance Studio, Str. Bărăției 33, București",
+      "imagine": "images/idance-2026-12-31.jpg",
+      "sursa": "IDance Studio",
+      "colectat_la": "2026-12-22T21:02:06.429794+00:00",
+      "manual": true
+    },
+    {
+      "id": "idance-2027-01-01",
+      "link": "https://www.instagram.com/p/DhLFKxOx50p/",
+      "titlu": "New Year's After Party – iDance",
+      "data_raw": "Vi, 1 ian. 2027",
+      "data_parsed": "2027-01-01T00:00:00",
+      "locatie": "iDance Studio, Str. Bărăției 33, București",
+      "imagine": "images/idance-2027-01-01.jpg",
+      "sursa": "IDance Studio",
+      "colectat_la": "2026-12-22T21:02:06.429794+00:00",
       "manual": true
     },
     {
@@ -338,6 +386,18 @@
       "colectat_la": "2026-10-13T19:28:33.045204+00:00"
     },
     {
+      "id": "paparazzi-2027-01-23",
+      "link": "https://www.instagram.com/p/DhOkbhqOn74/",
+      "titlu": "Latin Glam Night",
+      "data_raw": "Sâm, 23 ian. 2027 la 22:00",
+      "data_parsed": "2027-01-23T22:00:00",
+      "locatie": "Restaurant Paparazzi, București",
+      "imagine": "images/paparazzi-2027-01-23.jpg",
+      "sursa": "Paparazzi Latino Vibes",
+      "colectat_la": "2026-12-22T21:02:06.429794+00:00",
+      "manual": true
+    },
+    {
       "id": "2786292128435003",
       "link": "https://www.facebook.com/events/2786292128435003/",
       "titlu": "OBSESSION latino party - EMERALD DESIRE",
@@ -358,6 +418,18 @@
       "imagine": "images/1896573431757992.jpg",
       "sursa": "The Secret",
       "colectat_la": "2026-12-22T20:47:24.278343+00:00"
+    },
+    {
+      "id": "959524970367608",
+      "link": "https://www.facebook.com/events/959524970367608/",
+      "titlu": "Sensual Bachata Festival – 4th Edition",
+      "data_raw": "Vi, 12 feb. 2027 la 18:00 - 15 feb. 2027",
+      "data_parsed": "2027-02-12T18:00:00",
+      "locatie": "Terra Events Hall, București",
+      "imagine": "images/959524970367608.jpg",
+      "sursa": "Sensual Bachata Festival",
+      "colectat_la": "2026-12-22T21:02:06.429794+00:00",
+      "manual": true
     },
     {
       "id": "1954163295181299",
