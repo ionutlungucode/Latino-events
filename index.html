@@ -78,6 +78,8 @@
   }
   .chip:hover{ background: var(--white); }
   .chip.active{ background: var(--sun); }
+  .cities{ display: flex; gap: 8px; flex-wrap: wrap; }
+  .cities select{ max-width: 100%; cursor: pointer; }
   .search{
     flex: 1; min-width: 210px; margin-left: auto;
     display: flex; align-items: center; gap: 8px;
@@ -249,6 +251,11 @@
       <button type="button" class="chip" data-filter="weekend">Weekend</button>
       <button type="button" class="chip" data-filter="luna">Luna asta</button>
     </div>
+    <div class="cities" id="orase" role="group" aria-label="Filtrează după oraș">
+      <button type="button" class="chip active" data-oras="" aria-pressed="true">Toate orașele</button>
+      <button type="button" class="chip" data-oras="București" aria-pressed="false">București</button>
+      <select class="chip" id="alteOrase" aria-label="Alt oraș" hidden></select>
+    </div>
     <label class="search">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
       <input type="search" id="q" placeholder="Caută eveniment, loc, școală" aria-label="Caută evenimente">
@@ -384,12 +391,19 @@ function parseDataRaw(raw){
 function pregateste(ev){
   const p = parseDataRaw(ev.data_raw);
   return { ...ev, _data: p ? p.start : null, _sfarsit: p ? p.sfarsit : null, _areOra: p ? p.areOra : false,
-           _tip: p && p.sfarsit ? 'festival' : 'petrecere', _bucuresti: eBucuresti(ev.locatie) };
+           _tip: p && p.sfarsit ? 'festival' : 'petrecere', _bucuresti: eBucuresti(ev.locatie), _oras: orasDin(ev.locatie) };
 }
 
 /* Orașul e la sfârșitul locației („Club, Str. X 1, București”); așa „Bd. București, Ploiești” nu se încurcă */
 function eBucuresti(loc){
   return /(^|[\s,])(bucure[sșş]ti|bucharest)(\s*,?\s*sector(ul)?\s*\d)?(\s*,\s*rom[aâ]nia)?[\s.]*$/i.test(loc || '');
+}
+/* Orașul pentru filtru: ultima parte a locației, cu numele scrise diferit aduse la aceeași formă */
+const ORASE = { 'cluj':'Cluj-Napoca', 'limanu':'Vama Veche', 'schnitzel haus paulesti':'Păulești' };
+function orasDin(loc){
+  if(eBucuresti(loc)) return 'București';
+  const o = String(loc || '').replace(/,\s*rom[aâ]nia[\s.]*$/i, '').split(',').pop().trim();
+  return ORASE[o.toLowerCase()] || o;
 }
 /* În aceeași zi: întâi București, apoi celelalte orașe; în fiecare grup, după oră */
 const bucurestiIntai = (x, y) => y._bucuresti - x._bucuresti || x._data - y._data;
@@ -417,10 +431,12 @@ function dataScurta(d){ return `${d.getDate()} ${LUNI_SCURT[d.getMonth()]}`; }
 let evenimente = [];
 let filtruActiv = 'toate';
 let query = '';
+let oras = '';               // gol = toate orașele
 let vedere = 'lista';
 let saptamana = luni(new Date());
 
 function potrivesteCautarea(ev){
+  if(oras && ev._oras !== oras) return false;
   const q = query.trim().toLowerCase();
   return !q || `${ev.titlu} ${ev.locatie} ${ev.sursa}`.toLowerCase().includes(q);
 }
@@ -608,6 +624,36 @@ function randeazaCalendar(){
   wrap.scrollLeft = cap ? Math.max(0, cap.offsetLeft - 46) : 0;
 }
 
+/* ---------- Filtru pe orașe: doar cele cu evenimente care nu au trecut ---------- */
+function pregatesteOrase(){
+  const cate = {};
+  evenimente.forEach(ev => {
+    if(ev._oras && (!ev._data || capat(ev) >= azi0())) cate[ev._oras] = (cate[ev._oras] || 0) + 1;
+  });
+  const altele = Object.keys(cate).filter(o => o !== 'București').sort((a, b) => a.localeCompare(b, 'ro'));
+  const sel = document.getElementById('alteOrase');
+  sel.innerHTML = `<option value="">Alt oraș</option>` +
+    altele.map(o => `<option value="${esc(o)}">${esc(o)} (${cate[o]})</option>`).join('');
+  sel.hidden = !altele.length;
+  const buc = document.querySelector('[data-oras="București"]');
+  buc.hidden = !cate['București'];
+  buc.textContent = `București (${cate['București'] || 0})`;
+}
+function alegeOras(o){
+  oras = o;
+  document.querySelectorAll('[data-oras]').forEach(b => {
+    const ales = b.dataset.oras === o;
+    b.classList.toggle('active', ales);
+    b.setAttribute('aria-pressed', ales);
+  });
+  const sel = document.getElementById('alteOrase');
+  sel.value = o === 'București' ? '' : o;
+  sel.classList.toggle('active', !!sel.value);
+  randeaza();
+}
+document.querySelectorAll('[data-oras]').forEach(b => b.addEventListener('click', () => alegeOras(b.dataset.oras)));
+document.getElementById('alteOrase').addEventListener('change', e => alegeOras(e.target.value));
+
 /* ---------- Comenzi ---------- */
 function randeaza(){ vedere === 'lista' ? randeazaLista() : randeazaCalendar(); }
 
@@ -619,8 +665,8 @@ document.querySelectorAll('.seg button').forEach(btn => btn.addEventListener('cl
   document.getElementById('chips').hidden = vedere !== 'lista';
   randeaza();
 }));
-document.querySelectorAll('.chip').forEach(btn => btn.addEventListener('click', () => {
-  document.querySelectorAll('.chip').forEach(b => b.classList.remove('active'));
+document.querySelectorAll('[data-filter]').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('[data-filter]').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
   filtruActiv = btn.dataset.filter;
   randeaza();
@@ -688,6 +734,7 @@ incarca(SURSA_GITHUB, { signal: limita.signal })
   .catch(() => incarca('./'))
   .then(data => {
     evenimente = data.events.map(pregateste);
+    pregatesteOrase();
     if(data.actualizat_la){
       const d = new Date(data.actualizat_la);
       document.getElementById('updated').textContent =
@@ -700,6 +747,7 @@ incarca(SURSA_GITHUB, { signal: limita.signal })
     n.textContent = 'Nu am găsit events.json, așa că vezi evenimente de exemplu.';
     n.hidden = false;
     evenimente = demo().map(pregateste);
+    document.getElementById('orase').hidden = true;
     randeaza();
   });
 </script>
