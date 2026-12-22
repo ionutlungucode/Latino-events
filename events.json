@@ -1,5 +1,5 @@
 {
-  "actualizat_la": "2026-12-22T21:02:06.431933+00:00",
+  "actualizat_la": "2026-12-22T21:05:19.731600+00:00",
   "events": [
     {
       "id": "1236920168674567",
@@ -197,18 +197,6 @@
       "imagine": "images/salsacaliente-2026-12-31.jpg",
       "sursa": "Salsa Opt",
       "colectat_la": "2026-12-22T21:02:06.429794+00:00",
-      "manual": true
-    },
-    {
-      "id": "2548568795620668",
-      "link": "https://www.facebook.com/events/2548568795620668/",
-      "titlu": "REVELIONUL DANSATORILOR 2027 – LATINO VIBES",
-      "data_raw": "J, 31 dec. 2026 la 20:00",
-      "data_parsed": "2026-12-31T20:00:00",
-      "locatie": "Strada Sovata 1B, Oradea",
-      "imagine": "images/2548568795620668.jpg",
-      "sursa": "Latino Vibes Dance Academy",
-      "colectat_la": "2026-12-10T10:53:07.713985+00:00",
       "manual": true
     },
     {
