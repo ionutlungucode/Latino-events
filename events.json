@@ -1,5 +1,5 @@
 {
-  "actualizat_la": "2026-12-22T20:47:24.431204+00:00",
+  "actualizat_la": "2026-12-22T20:51:52.922370+00:00",
   "events": [
     {
       "id": "1236920168674567",
@@ -141,17 +141,6 @@
       "imagine": "images/2699238893923955-2026-12-24.jpg",
       "sursa": "Latin Nights 4friends",
       "colectat_la": "2026-12-22T20:47:24.278343+00:00"
-    },
-    {
-      "id": "1145852341485713",
-      "link": "https://www.facebook.com/events/1145852341485713/",
-      "titlu": "CHRISTMAS PARTY – LATIN ESCAPE",
-      "data_raw": "Vi, 25 dec. 2026 la 20:00",
-      "data_parsed": "2026-12-25T20:00:00",
-      "locatie": "Ploiești",
-      "imagine": "images/1145852341485713.jpg",
-      "sursa": "Latin Escape",
-      "colectat_la": "2026-12-14T23:29:24.518925+00:00"
     },
     {
       "id": "1399881375419324",
