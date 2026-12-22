@@ -384,8 +384,15 @@ function parseDataRaw(raw){
 function pregateste(ev){
   const p = parseDataRaw(ev.data_raw);
   return { ...ev, _data: p ? p.start : null, _sfarsit: p ? p.sfarsit : null, _areOra: p ? p.areOra : false,
-           _tip: p && p.sfarsit ? 'festival' : 'petrecere' };
+           _tip: p && p.sfarsit ? 'festival' : 'petrecere', _bucuresti: eBucuresti(ev.locatie) };
 }
+
+/* Orașul e la sfârșitul locației („Club, Str. X 1, București”); așa „Bd. București, Ploiești” nu se încurcă */
+function eBucuresti(loc){
+  return /(^|[\s,])(bucure[sșş]ti|bucharest)(\s*,?\s*sector(ul)?\s*\d)?(\s*,\s*rom[aâ]nia)?[\s.]*$/i.test(loc || '');
+}
+/* În aceeași zi: întâi București, apoi celelalte orașe; în fiecare grup, după oră */
+const bucurestiIntai = (x, y) => y._bucuresti - x._bucuresti || x._data - y._data;
 
 function azi0(){ return zi0(new Date()); }
 function plusZile(d, n){ const x = new Date(d); x.setDate(x.getDate() + n); return x; }
@@ -472,11 +479,11 @@ function randeazaLista(){
   }
 
   const a0 = azi0(), anulAcum = new Date().getFullYear();
-  const viitoare = lista.filter(e => e._data && capat(e) >= a0).sort((x, y) => x._data - y._data);
+  const viitoare = lista.filter(e => e._data && capat(e) >= a0).sort((x, y) => zi0(x._data) - zi0(y._data) || bucurestiIntai(x, y));
   const curand   = viitoare.filter(e => e._data.getFullYear() === anulAcum);
   const departe  = viitoare.filter(e => e._data.getFullYear() !== anulAcum);
-  const faraData = lista.filter(e => !e._data);
-  const trecute  = lista.filter(e => e._data && capat(e) < a0).sort((x, y) => y._data - x._data);
+  const faraData = lista.filter(e => !e._data).sort((x, y) => y._bucuresti - x._bucuresti);
+  const trecute  = lista.filter(e => e._data && capat(e) < a0).sort((x, y) => zi0(y._data) - zi0(x._data) || bucurestiIntai(x, y));
   let html = '';
   if(curand.length)   html += `<div class="section-label">Urmează</div>` + curand.map(card).join('');
   if(departe.length)  html += `<div class="section-label">${departe[0]._data.getFullYear()} și mai departe</div>` + departe.map(card).join('');
@@ -495,19 +502,23 @@ function peSeara(d){
   return { zi: tarziu ? plusZile(zi, -1) : zi, ora: d.getHours() + d.getMinutes() / 60 + (tarziu ? 24 : 0) };
 }
 
-/* Așază pe coloane evenimentele care se suprapun */
+/* Așază pe coloane evenimentele care se suprapun, cu cele din București în stânga */
 function asazaColoane(items){
   items.sort((a, b) => a.start - b.start || a.end - b.end);
   let grup = [], capat = -Infinity;
   const inchide = () => {
-    const n = Math.max(...grup.map(i => i.col)) + 1;
-    grup.forEach(i => i.cols = n);
+    const coloane = [];
+    grup.sort((a, b) => b.ev._bucuresti - a.ev._bucuresti || a.start - b.start);
+    for(const it of grup){
+      let c = coloane.findIndex(col => col.every(x => x.end <= it.start || x.start >= it.end));
+      if(c < 0) c = coloane.push([]) - 1;
+      coloane[c].push(it); it.col = c;
+    }
+    grup.forEach(i => i.cols = coloane.length);
   };
   for(const it of items){
     if(grup.length && it.start >= capat){ inchide(); grup = []; capat = -Infinity; }
-    const ocupate = grup.filter(g => g.end > it.start).map(g => g.col);
-    let c = 0; while(ocupate.includes(c)) c++;
-    it.col = c; grup.push(it); capat = Math.max(capat, it.end);
+    grup.push(it); capat = Math.max(capat, it.end);
   }
   if(grup.length) inchide();
   return items;
@@ -544,6 +555,8 @@ function randeazaCalendar(){
     if(s.zi < saptamana || s.zi >= sfarsit) continue;
     zile[Math.round((s.zi - saptamana) / ZI_MS)].cuOra.push({ ev, start: s.ora, end: s.ora + DURATA_ORE });
   }
+
+  zile.forEach(z => z.faraOra.sort(bucurestiIntai));
 
   const toate = zile.flatMap(z => z.cuOra);
   const oraStart = Math.min(18, ...toate.map(i => Math.floor(i.start)));
