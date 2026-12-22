@@ -6,6 +6,7 @@
 <title>Latino Events — Evenimente latino în București</title>
 <meta name="description" content="Toate serile de salsa, bachata și kizomba din București, pe listă și pe calendar.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Chivo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -649,10 +650,31 @@ function demo(){
   ];
 }
 
-fetch('./events.json')
-  .then(r => { if(!r.ok) throw new Error(r.status); return r.json(); })
+/* Evenimentele și afișele vin direct din GitHub, ca o actualizare să nu ceară deploy.
+   Dacă GitHub nu răspunde, folosim copia publicată la ultimul deploy. */
+const SURSA_GITHUB = 'https://raw.githubusercontent.com/ionutlungucode/Latino-events/main/';
+
+function incarca(baza, optiuni){
+  return fetch(baza + 'events.json', optiuni)
+    .then(r => { if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(data => {
+      if(!Array.isArray(data.events)) throw new Error('events.json invalid');
+      // căile relative (images/...) se citesc din același loc ca lista
+      data.events.forEach(ev => {
+        if(ev.imagine && !/^https?:/i.test(ev.imagine)) ev.imagine = baza + ev.imagine;
+      });
+      return data;
+    });
+}
+
+const limita = new AbortController();
+const cronometru = setTimeout(() => limita.abort(), 6000);
+
+incarca(SURSA_GITHUB, { signal: limita.signal })
+  .finally(() => clearTimeout(cronometru))
+  .catch(() => incarca('./'))
   .then(data => {
-    evenimente = (data.events || []).map(pregateste);
+    evenimente = data.events.map(pregateste);
     if(data.actualizat_la){
       const d = new Date(data.actualizat_la);
       document.getElementById('updated').textContent =

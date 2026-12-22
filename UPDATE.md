@@ -25,7 +25,7 @@ Pagina are și evenimente non-latino (retro, whist, puzzle, revelion etc.). Păs
 5. Data: `data_raw` în format Facebook (`Vi, 30 oct. la 23:00`; `Mâine`/`Azi` se convertesc în dată reală), `data_parsed` ISO.
 6. Evenimentele care se repetă (aceeași petrecere în mai multe date) → câte o intrare per dată.
 7. Șterge evenimentele trecute de mai mult de 7 zile; păstrează restul + pozele existente. Dacă o pagină nu poate fi citită, păstrează evenimentele ei vechi și raportează.
-8. `actualizat_la` = acum (UTC). Commit „Auto: actualizare evenimente <data>” + `git push` (Netlify publică automat).
+8. `actualizat_la` = acum (UTC). Commit „Auto: actualizare evenimente <data>” + `git push` (pagina citește `events.json` și `images/` direct din GitHub, ramura `main`; apar pe site în ~5 minute, **fără deploy Netlify**; nu porni deploy manual).
 9. Raport scurt: ce e nou, ce a dispărut, ce pagini au dat eroare.
 
 ## Poze (salvate local în images/, nu linkuri Facebook)

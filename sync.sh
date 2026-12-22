@@ -17,5 +17,5 @@ else
   git add events.json
   git commit -m "Auto: actualizare evenimente $(date '+%Y-%m-%d %H:%M')"
   git push
-  echo "=== Push OK — Netlify va redeploya automat. ==="
+  echo "=== Push OK — evenimentele apar pe site in ~5 minute, fara deploy. ==="
 fi
