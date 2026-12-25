@@ -1,5 +1,5 @@
 {
-  "actualizat_la": "2026-12-22T21:05:19.731600+00:00",
+  "actualizat_la": "2026-12-25T09:38:18.761493+00:00",
   "events": [
     {
       "id": "1236920168674567",
@@ -303,6 +303,18 @@
       "imagine": "images/idance-2026-12-31.jpg",
       "sursa": "IDance Studio",
       "colectat_la": "2026-12-22T21:02:06.429794+00:00",
+      "manual": true
+    },
+    {
+      "id": "aiudance-2026-12-31",
+      "link": "https://aiudance.ro/evenimente/",
+      "titlu": "Party Latino de Revelion",
+      "data_raw": "J, 31 dec. 2026 la 22:00",
+      "data_parsed": "2026-12-31T22:00:00",
+      "locatie": "AIU Dance, Calea Moșilor 21, etaj 1, București",
+      "imagine": "images/aiudance-2026-12-31.jpg",
+      "sursa": "AIU Dance",
+      "colectat_la": "2026-12-25T09:38:18.760164+00:00",
       "manual": true
     },
     {
