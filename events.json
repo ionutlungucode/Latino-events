@@ -1,124 +1,6 @@
 {
-  "actualizat_la": "2026-12-25T09:38:18.761493+00:00",
+  "actualizat_la": "2026-12-29T16:32:14.076660+00:00",
   "events": [
-    {
-      "id": "1236920168674567",
-      "link": "https://www.facebook.com/events/1236920168674567/",
-      "titlu": "Good Mood Dance Studio Christmas Party",
-      "data_raw": "Mi, 16 dec. 2026 la 18:00",
-      "data_parsed": "2026-12-16T18:00:00",
-      "locatie": "Strada Constantin Mille 18, București",
-      "imagine": "images/1236920168674567.jpg",
-      "sursa": "Good Mood Dance Studio",
-      "colectat_la": "2026-12-07T17:55:42.580528+00:00",
-      "manual": true
-    },
-    {
-      "id": "2699238893923955-2026-12-17",
-      "link": "https://www.facebook.com/events/2699238893923955/",
-      "titlu": "Latin Nights 4friends every thursday 2026",
-      "data_raw": "J, 17 dec. 2026 la 21:00",
-      "data_parsed": "2026-12-17T21:00:00",
-      "locatie": "Victoriei Ballroom, București",
-      "imagine": "images/2699238893923955-2026-12-17.jpg",
-      "sursa": "Latin Nights 4friends",
-      "colectat_la": "2026-12-14T23:29:24.518925+00:00"
-    },
-    {
-      "id": "1459262029705743",
-      "link": "https://www.facebook.com/events/1459262029705743/",
-      "titlu": "ELF PARTY – THE ELVES TAKE OVER!",
-      "data_raw": "Vi, 18 dec. 2026 la 21:00",
-      "data_parsed": "2026-12-18T21:00:00",
-      "locatie": "Ploiești",
-      "imagine": "images/1459262029705743.jpg",
-      "sursa": "Latin Escape",
-      "colectat_la": "2026-12-07T17:53:34.000826+00:00"
-    },
-    {
-      "id": "3189108381280151",
-      "link": "https://www.facebook.com/events/3189108381280151/",
-      "titlu": "Sonrisa Special Weekend – Christmas Edition",
-      "data_raw": "Vi, 18 dec. 2026 la 21:00 - 19 dec. 2026",
-      "data_parsed": "2026-12-18T21:00:00",
-      "locatie": "Sonrisa Dance Center, Piața Mihai Viteazu 17, Cluj-Napoca",
-      "imagine": "images/3189108381280151.jpg",
-      "sursa": "Sonrisa Dance Center",
-      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
-      "manual": true
-    },
-    {
-      "id": "dancexplosion-2026-12-18",
-      "link": "https://www.instagram.com/p/Dg7Y59kgtRw/",
-      "titlu": "Latino Christmas Party – Dance Xplosion",
-      "data_raw": "Vi, 18 dec. 2026 la 21:00",
-      "data_parsed": "2026-12-18T21:00:00",
-      "locatie": "Dance Xplosion Academy, Bd. Victoriei 42, et. 3, Sibiu",
-      "imagine": "images/dancexplosion-2026-12-18.jpg",
-      "sursa": "Dance Xplosion Academy",
-      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
-      "manual": true
-    },
-    {
-      "id": "salsacaliente-2026-12-18",
-      "link": "https://www.instagram.com/p/Dg7jsubNQAf/",
-      "titlu": "Petrecere Dominicană – Salsa Caliente",
-      "data_raw": "Vi, 18 dec. 2026 la 21:00",
-      "data_parsed": "2026-12-18T21:00:00",
-      "locatie": "Salsa Caliente, Intrarea Iulia Hasdeu 1, București",
-      "imagine": "images/salsacaliente-2026-12-18.jpg",
-      "sursa": "Salsa Opt",
-      "colectat_la": "2026-12-14T23:24:04.302203+00:00",
-      "manual": true
-    },
-    {
-      "id": "2515567752283514",
-      "link": "https://www.facebook.com/events/2515567752283514/",
-      "titlu": "Urban Kiz & Tarraxo Bootcamp Bucharest",
-      "data_raw": "Sâm, 19 dec. 2026 la 12:00",
-      "data_parsed": "2026-12-19T12:00:00",
-      "locatie": "Adicto, Strada Vaselor 10, București",
-      "imagine": "images/2515567752283514.jpg",
-      "sursa": "Urban Kiz & Tarraxo Bucharest",
-      "colectat_la": "2026-11-24T17:02:56.208337+00:00",
-      "manual": true
-    },
-    {
-      "id": "1641830150651318",
-      "link": "https://www.facebook.com/events/1641830150651318/",
-      "titlu": "Salsa Factory 18th Anniversary",
-      "data_raw": "Dum, 20 dec. 2026 la 18:00",
-      "data_parsed": "2026-12-20T18:00:00",
-      "locatie": "Amalfi Alegria, București",
-      "imagine": "images/1641830150651318.jpg",
-      "sursa": "Salsa Factory",
-      "colectat_la": "2026-12-02T18:21:46.172916+00:00",
-      "manual": true
-    },
-    {
-      "id": "magicdance-2026-12-20",
-      "link": "https://www.facebook.com/MagicDanceBucuresti/",
-      "titlu": "Salsa · Bachata · Kizomba – Magic Dance Academy",
-      "data_raw": "Dum, 20 dec. 2026 la 18:00",
-      "data_parsed": "2026-12-20T18:00:00",
-      "locatie": "Str. Justiției 54, clădirea Ascensorul, et. 3, București",
-      "imagine": "images/magicdance-2026-12-20.jpg",
-      "sursa": "Magic Dance Academy",
-      "colectat_la": "2026-12-14T23:18:24.197521+00:00",
-      "manual": true
-    },
-    {
-      "id": "1846003009886480",
-      "link": "https://www.facebook.com/events/1846003009886480/",
-      "titlu": "CHRISTMAS PARTY",
-      "data_raw": "Dum, 20 dec. 2026 la 20:00",
-      "data_parsed": "2026-12-20T20:00:00",
-      "locatie": "Ipotetic Club, București",
-      "imagine": "images/1846003009886480.jpg",
-      "sursa": "Adicto",
-      "colectat_la": "2026-12-02T18:21:46.172916+00:00",
-      "manual": true
-    },
     {
       "id": "1534560091914259",
       "link": "https://www.facebook.com/events/1534560091914259/",
@@ -341,6 +223,41 @@
       "colectat_la": "2026-12-07T17:53:34.000826+00:00"
     },
     {
+      "id": "1579611410894078",
+      "link": "https://www.facebook.com/events/1579611410894078/",
+      "titlu": "DANCER’S NIGHT – WELCOME 2027",
+      "data_raw": "Sâm, 2 ian. 2027 la 22:00",
+      "data_parsed": "2027-01-02T22:00:00",
+      "locatie": "Silver 61 – Old School Restaurant, Calea Plevnei 61, București",
+      "imagine": "images/1579611410894078.jpg",
+      "sursa": "Galaxy Dance Company & Events",
+      "colectat_la": "2026-12-29T16:31:54.048732+00:00",
+      "manual": true
+    },
+    {
+      "id": "649603471173482-2027-01-03",
+      "link": "https://www.facebook.com/events/649603471173482/",
+      "titlu": "Sunday Salsa Social by Salsa On Sundays",
+      "data_raw": "Dum, 3 ian. 2027 la 14:00",
+      "data_parsed": "2027-01-03T14:00:00",
+      "locatie": "Ipotetic, Str. Bărăției 31, București",
+      "imagine": "images/649603471173482-2027-01-03.jpg",
+      "sursa": "Salsa On Sundays",
+      "colectat_la": "2026-12-29T16:31:54.048732+00:00",
+      "manual": true
+    },
+    {
+      "id": "1894892051544001",
+      "link": "https://www.facebook.com/events/1894892051544001/",
+      "titlu": "LATIN ESCAPE – TO A NEW BEGINNING",
+      "data_raw": "Vi, 8 ian. 2027 la 21:00",
+      "data_parsed": "2027-01-08T21:00:00",
+      "locatie": "Restaurant DaVinci, Str. Bobâlna 52, Ploiești",
+      "imagine": "images/1894892051544001.jpg",
+      "sursa": "Latin Escape",
+      "colectat_la": "2026-12-29T16:31:54.048732+00:00"
+    },
+    {
       "id": "1690855929093491",
       "link": "https://www.facebook.com/events/1690855929093491/",
       "titlu": "AZEMBORA! – Kizomba @ Paparazzi",
@@ -409,6 +326,18 @@
       "colectat_la": "2026-11-18T11:19:39.617555+00:00"
     },
     {
+      "id": "1180903508200999",
+      "link": "https://www.facebook.com/events/1180903508200999/",
+      "titlu": "11 ani de Dance 4 Fun!",
+      "data_raw": "Sâm, 30 ian. 2027 la 19:00",
+      "data_parsed": "2027-01-30T19:00:00",
+      "locatie": "Cafeneaua Actorilor, Parcul Tineretului, București",
+      "imagine": "images/1180903508200999.jpg",
+      "sursa": "Dance 4Fun",
+      "colectat_la": "2026-12-29T16:31:54.048732+00:00",
+      "manual": true
+    },
+    {
       "id": "1896573431757992",
       "link": "https://www.facebook.com/events/1896573431757992/",
       "titlu": "The Secret - CHECKMATE",
@@ -452,6 +381,17 @@
       "imagine": "images/1779940867068548.jpg",
       "sursa": "Hypnotic Latin Party",
       "colectat_la": "2026-12-22T20:47:24.278343+00:00"
+    },
+    {
+      "id": "1403829168090191",
+      "link": "https://www.facebook.com/events/1403829168090191/",
+      "titlu": "Oltenia Salsa Fest ediția a 9-a",
+      "data_raw": "Vi, 26 feb. 2027 la 18:00 - 28 feb. 2027",
+      "data_parsed": "2027-02-26T18:00:00",
+      "locatie": "Ramada Plaza, Craiova",
+      "imagine": "images/1403829168090191.jpg",
+      "sursa": "Oltenia Salsa Fest",
+      "colectat_la": "2026-12-29T16:31:54.048732+00:00"
     },
     {
       "id": "956145186995119",
