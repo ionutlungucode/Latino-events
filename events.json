@@ -1,5 +1,5 @@
 {
-  "actualizat_la": "2026-12-29T16:32:14.076660+00:00",
+  "actualizat_la": "2026-12-29T16:53:51.374103+00:00",
   "events": [
     {
       "id": "1534560091914259",
@@ -79,6 +79,18 @@
       "imagine": "images/salsacaliente-2026-12-31.jpg",
       "sursa": "Salsa Opt",
       "colectat_la": "2026-12-22T21:02:06.429794+00:00",
+      "manual": true
+    },
+    {
+      "id": "mechanopub-2026-12-31",
+      "link": "https://www.instagram.com/p/Df8nxiaCsmy/",
+      "titlu": "Revelion 2027 la Mechano Pub",
+      "data_raw": "J, 31 dec. 2026",
+      "data_parsed": "2026-12-31T00:00:00",
+      "locatie": "Mechano Pub, Regie, Cămin P16, București",
+      "imagine": "images/mechanopub-2026-12-31.jpg",
+      "sursa": "Mechano Pub",
+      "colectat_la": "2026-12-29T16:53:51.373324+00:00",
       "manual": true
     },
     {
